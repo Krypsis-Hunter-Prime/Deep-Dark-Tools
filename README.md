@@ -1,13 +1,6 @@
-# Deep-Dark-Tools
-This is a collection of OSINT tools used to conduct hunting activities 
+These are tools that are using in the CLI. These can be used in automation as well as progomatically searching or alerting to Dark Web Hits
 
-Source:
+OWASP TorBot
+https://owasp.org/www-project-torbot/
 
-Kali Linux
-https://www.kali.org/get-kali/#kali-platforms
-
-Tails OS
-https://tails.net/install/index.en.html
-
-Whonix
-https://www.whonix.org/wiki/Download
+OnionScanner
